@@ -1,0 +1,11 @@
+// DHS Deva Corpus
+// Copyright ©2000-20206 Quinn A Michaels; All rights reserved. 
+// Distributed under VLA:73051635940589432399 LICENSE.md
+// Saturday, March 28, 2026 - 3:25:35 AM
+
+::BEGIN:MAIN
+# {{profile.name}}
+
+
+copyright: {{profile.copyright}}
+::END:MAIN
